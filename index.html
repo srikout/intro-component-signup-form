@@ -22,59 +22,65 @@
     class="min-h-screen flex flex-col bg-red-400 bg-[url(/images/bg-intro-mobile.png)] md:bg-[url(/images/bg-intro-desktop.png)]"
   >
     <main
-      class="flex-1 font-display p-8 md:px-18 flex flex-col gap-4 md:flex-row md:items-center md:gap-14"
+      class="flex-1 font-display w-full p-12 flex flex-col gap-4 md:flex-row md:items-center md:gap-10 md:max-w-6xl mx-auto"
     >
       <div
-        class="md:flex-1 md:flex md:flex-col md:justify-center text-container text-white text-center md:text-left gap-3"
+        class="intro-container md:flex-1 flex flex-col md:justify-center text-white text-center md:text-left gap-3"
       >
         <h1 class="text-2xl md:text-4xl font-bold text-shadow-xs">
           Learn to code by<br />
           watching others
         </h1>
-        <p class="text-lg text-shadow-sm">
+        <p class="text-lg text-shadow-md">
           See how experienced developers solve problems in real-time. Watching
-          scripted tutorials is great, but understand how developers think is
+          scripted tutorials is great, but understanding how developers think is
           invaluable.
         </p>
       </div>
-      <div class="form-container md:flex-1">
+      <div class="form-container md:flex-[0.8]">
         <p
-          class="bg-purple-700 hover:bg-purple-800 py-2 my-4 rounded-md shadow-xl/20 text-center text-white cursor-pointer"
+          class="bg-purple-700 py-2 md:py-3 mb-5 rounded-md shadow-xl/30 text-center text-white"
         >
-          <span class="font-semibold">Try it free 7</span> days then<br />
+          <span class="font-semibold">Try it free 7</span> days then<br
+            class="md:hidden"
+          />
           $20/mo. thereafter
         </p>
 
-        <form class="bg-white rounded-md shadow-xl/20 p-4 flex flex-col gap-3">
+        <form
+          class="bg-white rounded-md shadow-xl/20 p-5 md:p-8 flex flex-col gap-3"
+        >
           <input
             type="text"
             placeholder="First Name"
-            class="p-3 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
+            class="p-4 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
           />
           <input
             type="text"
             placeholder="Last Name"
-            class="p-3 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
+            class="p-4 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
           />
           <input
             type="email"
             placeholder="Email Address"
-            class="p-3 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
+            class="p-4 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
           />
           <input
             type="password"
             placeholder="Password"
-            class="p-3 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
+            class="p-4 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
           />
           <button
             type="submit"
-            class="w-full p-3 rounded-md text-lg bg-green-400 hover:bg-green-600 text-white text-shadow-lg tracking-wider uppercase cursor-pointer"
+            class="w-full p-4 rounded-md text-lg bg-green-400 hover:bg-green-500 text-white text-shadow-lg tracking-wider uppercase cursor-pointer"
           >
             Claim your free trial
           </button>
-          <p class="text-sm px-3 text-center text-gray-400">
+          <p class="text-sm px-2 text-center text-gray-400">
             By clicking the button, you are agreeing to our
-            <span class="text-red-400 font-semibold">Terms & Services</span>
+            <span class="text-red-400 font-semibold cursor-pointer"
+              >Terms & Services</span
+            >
           </p>
         </form>
       </div>
