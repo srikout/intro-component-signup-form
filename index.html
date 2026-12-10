@@ -48,67 +48,97 @@
         </p>
 
         <form
+          novalidate
           id="sign-up"
-          class="bg-white rounded-md shadow-xl/20 p-5 flex flex-col gap-4"
+          class="bg-white rounded-md shadow-xl/20 p-5 flex flex-col gap-3"
         >
           <div class="relative pb-4">
             <input
+              id="input-firstName"
               type="text"
               name="firstName"
               placeholder="First Name"
               required
-              class="p-2 pr-10 border border-red-400 rounded-md font-medium text-neutral-900 w-full"
+              pattern="[A-Za-z]+"
+              maxlength="8"
+              class="p-2 pr-10 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
             />
-            <img class="absolute right-3 top-2" src="images/icon-error.svg" />
+            <img
+              id="error-firstName-image"
+              class="absolute right-3 top-2 hidden"
+              src="images/icon-error.svg"
+            />
 
             <p
-              class="error-message absolute right-1 mt-px text-xs italic text-red-400"
+              id="error-firstName-text"
+              class="error-message absolute right-1 mt-px text-xs italic text-red-400 hidden"
             >
               First name cannot be empty
             </p>
           </div>
           <div class="relative pb-4">
             <input
+              id="input-lastName"
               type="text"
               name="lastName"
               placeholder="Last Name"
               required
-              class="p-2 pr-10 border border-red-400 rounded-md font-medium text-neutral-900 w-full"
+              pattern="[A-Za-z]+"
+              maxlength="10"
+              class="p-2 pr-10 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
             />
             <p
-              class="error-message absolute right-1 mt-px text-xs italic text-red-400"
+              id="error-lastName-text"
+              class="error-message absolute right-1 mt-px text-xs italic text-red-400 hidden"
             >
               Last name cannot be empty
             </p>
-            <img class="absolute right-3 top-2" src="images/icon-error.svg" />
+            <img
+              id="error-lastName-image"
+              class="absolute right-3 top-2 hidden"
+              src="images/icon-error.svg"
+            />
           </div>
           <div class="relative pb-5">
             <input
+              id="input-email"
               type="email"
               name="email"
               placeholder="Email Address"
               required
-              class="p-2 pr-10 border border-red-400 rounded-md font-medium text-neutral-900 w-full"
+              class="p-2 pr-10 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
             />
-            <img class="absolute right-3 top-2" src="images/icon-error.svg" />
-
             <p
-              class="error-message absolute right-1 mt-px text-xs italic text-red-400"
+              id="error-email-text"
+              class="absolute right-1 mt-px text-xs italic text-red-400 hidden"
             >
               Email cannot be empty
             </p>
+            <img
+              id="error-email-image"
+              class="absolute right-3 top-2 hidden"
+              src="images/icon-error.svg"
+            />
           </div>
           <div class="relative pb-5">
             <input
+              id="input-password"
               type="password"
               name="password"
               placeholder="Password"
               required
-              class="p-2 pr-10 border border-red-400 rounded-md font-medium text-neutral-900 w-full"
+              minlength="5"
+              maxlength="8"
+              class="p-2 pr-10 border border-neutral-300 rounded-md font-medium text-neutral-900 w-full"
             />
-            <img class="absolute right-3 top-2" src="images/icon-error.svg" />
+            <img
+              id="error-password-image"
+              class="absolute right-3 top-2 hidden"
+              src="images/icon-error.svg"
+            />
             <p
-              class="error-message absolute right-1 mt-px text-xs italic text-red-400"
+              id="error-password-text"
+              class="absolute right-1 mt-px text-xs italic text-red-400 hidden"
             >
               Password cannot be empty
             </p>
@@ -121,7 +151,7 @@
               Claim your free trial
             </button>
             <p
-              class="mt-1.5 px-1 text-[10px] text-center md:whitespace-nowrap text-gray-400"
+              class="mt-1.5 px-1 text-[9px] text-center md:whitespace-nowrap text-gray-400"
             >
               By clicking the button, you are agreeing to our
               <span class="text-red-400 font-semibold cursor-pointer"
